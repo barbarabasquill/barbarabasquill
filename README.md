@@ -53,6 +53,19 @@ I leverage this GitHub profile to host my open-source marketing frameworks, prog
 
 *📁 [Sales Enablement Content Builder](https://github.com/barbarabasquill/sales-enablement-content-builder))  
 > AI-assisted system for transforming complex AI, cloud, cybersecurity, and SaaS solutions into seller-ready content.
+>
+> 
+### 🤖 AI-Orchestrated Outbound Engine for Sales
+
+**Cybersecurity | Agentic GTM | Signal-Based Selling | AI Sales Automation**
+
+Designed an AI-orchestrated outbound workflow combining Claude/ChatGPT, Firecrawl, Codex, Clay, Warmly, Qualified, Bombora, and Wappalyzer to identify net-new cybersecurity accounts, detect buying signals, and prepare personalized sales outreach.
+
+**Result: 5–10 net-new accounts per sales representative every 48–72 hours**, with CIO/CISO/CFO prospect context and signal-based personalization.
+
+![AI-Orchestrated Outbound Engine for Sales](AI_Orchestrated_Outbound_Engine_for_Sales_preview.png)
+
+[View full-size workflow](AI_Orchestrated_Outbound_Engine_for_Sales_preview.png)
 
 ---
 ### 💬 Connect With Me
