@@ -73,4 +73,5 @@ Designed an AI-orchestrated outbound workflow combining Claude/ChatGPT, Firecraw
 - 💼 **LinkedIn:** (https://www.linkedin.com/in/enterprisemarketing/)
 - 🌐 **Portfolio & Certifications:** (https://www.credly.com/users/barbara-basquill/badges/credly)
 - 🌐 **AI Agent Portfolio:** [View my AI agent portfolio](https://claude.ai/artifact/GtfbxaJ4fvKSmjr4b4htuG)
+- 🌐 The Momentum Marketer: Barbara Basquill on AI, Instinct, and Revenue-Driven Growth:(https://itechseries.com/interviews/ai-revenue-growth/)
 - 🌐 **Security Marketing Portfolio:** (https://docs.google.com/document/d/1YpURwH7jPJiToHHAj19-Oq2ESw7-6bv7HXE_EW0xRgY/edit?usp=sharing))
