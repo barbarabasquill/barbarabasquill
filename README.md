@@ -1,6 +1,6 @@
 
 # Hi, I'm Barbara Basquill 👋
-### B2B Marketing Leader | Enterprise Demand Generation- ABM - Growth | Cybersecurity & SaaS Specialist
+### B2B Marketing Leader | Demand Generation- ABM - Growth | Cybersecurity & SaaS Specialist
 
 A growth-driven and data-backed Marketing Executive with extensive experience building high-impact demand generation, Account-Based Marketing (ABM), customer marketing, and channel enablement programs for global technology leaders (including **Cisco**, **Red Hat-IBM**, **Forcepoint**, and **Delinea**). 
 
